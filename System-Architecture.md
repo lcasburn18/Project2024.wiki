@@ -1,3 +1,4 @@
+### System Architecture
 The task manager follows a client-server architecture where the frontend communicates with the backend through an API. The application is divided into the following major components:
 ### 1. Frontend (Client-Side)
 The frontend is built with React and is responsible for rendering the user interface and providing interactive elements for managing tasks.

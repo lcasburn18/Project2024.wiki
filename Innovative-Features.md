@@ -19,7 +19,7 @@ Why it’s innovative:
 Provides a user-friendly way to set task deadlines, eliminating the need for manual date input.
 The dynamic date picker makes it easier for users to visually manage due dates and adjust deadlines on the go.
 
-### Real-Time Task Completion and Incomplete State Toggle:
+### Real-Time Task Completion State Toggle:
 Feature Description:
 Tasks can be dynamically marked as completed or incomplete, and the task manager automatically updates the UI accordingly.
 

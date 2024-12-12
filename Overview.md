@@ -1,0 +1,2 @@
+
+The Task Manager application is designed to help users efficiently manage tasks, providing an intuitive interface and functionalities to create, read, update, and delete tasks, track their completion, and store data persistently. The application uses MongoDB for data storage, Express for the backend, and React for the frontend. The server runs on Node.js.
